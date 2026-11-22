@@ -1,5 +1,14 @@
 [
  {
+  "date_found": "2026-11-22",
+  "company": "Waymo",
+  "role": "L4 engineer (PERM 타임라인 문의 글)",
+  "visa_type": "Green Card",
+  "summary": "Blind 공개 게시글에서 Waymo 재직자가 PERM 진행 기간을 문의하며, 리크루터가 PERM을 입사 첫날부터 지원하고 비자 만료 임박 순으로 우선 처리한다고 들었다고 언급. 개인 후기로 정책 확증은 아님(미검증). 성공 '완료' 사례는 아니고 진행 중 신호.",
+  "platform": "Blind",
+  "source_url": "https://www.teamblind.com/post/waymo-perm-how-long-from-day-1-to-filing-54awy6k5"
+ },
+ {
   "date_found": "2026-11-08",
   "company": "unspecified",
   "role": "Perception/controls lead engineer (autonomous systems & vehicle safety software)",
