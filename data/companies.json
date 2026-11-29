@@ -54,6 +54,11 @@
   "funding_stage": "Public (NYSE: JOBY)",
   "recent_news": [
    {
+    "date": "2026-11-10",
+    "summary": "Joby·Archer 모두 미국 초기 승객 운항 목표를 2027로 연기(추가 비행시험·FAA 승인 필요). Joby Q3 레터(11/04): 하반기 현금 사용 $385-415M 가이던스.",
+    "source_url": "https://www.ainonline.com/aviation-news/futureflight/2026-11-10/joby-and-archer-push-evtol-passenger-flights-2027"
+   },
+   {
     "date": "2026-11-04",
     "summary": "Q3 2026 실적: 매출 약 $55M(대부분 Blade), 순손실 $211.8M, 현금·투자 약 $2.2B(ATM 약 $128M 포함). FAA 5단계 중 최종 'for credit' 테스트 진행, FAA 파일럿 훈련·TIA 비행시험은 2027 상반기 예상(단일 소스 포함).",
     "source_url": "https://www.jobyaviation.com/news/joby-reports-third-quarter-2026-financial-results"
@@ -96,11 +101,11 @@
     "notes": "Python으로 system safety 프로세스 자동화 도구 개발 — AI 기반 safety 자동화와 직접 관련. 집계 사이트 출처, 현재 오픈 미확인."
    }
   ],
-  "last_updated": "2026-11-15",
+  "last_updated": "2026-11-29",
   "growth_assessment": {
    "signal": "stable",
-   "rationale": "현금 $2.2B로 런웨이는 충분하나 분기 순손실 ~$210M이고 하반기 현금 사용 $385-415M 가이던스(단일 소스). FAA 인증 최종 단계 진입했지만 상업 운항은 2027로 후행; 안전 직군 채용 이력과 H-1B 이력은 유지.",
-   "last_checked": "2026-11-15"
+   "rationale": "FAA 인증 최종 단계(for-credit 테스트)이나 상업 운항이 2027로 한 번 더 후행; 분기 현금 소모 큼(하반기 $385-415M 가이던스)이라 runway는 충분하나 타임라인 지연 리스크. 레이오프 보도는 확인 못함.",
+   "last_checked": "2026-11-29"
   }
  },
  {
@@ -111,6 +116,11 @@
   "headcount_estimate": "미확인 (verified 아님)",
   "funding_stage": "Public (NYSE: ACHR)",
   "recent_news": [
+   {
+    "date": "2026-11-10",
+    "summary": "Archer, FAA 3단계 완료 및 LA 유인 시연용 Market Survey Certificate 보도; 승객 운항은 2027로 연기.",
+    "source_url": "https://avweb.com/?p=399452"
+   },
    {
     "date": "2026-11-10",
     "summary": "Joby·Archer 모두 2027년 미국 내 초기 상업 승객 운항을 목표로 한다는 보도(Archer Q3 콜 11/9; Midnight 50시간 비행시험 필요). Archer Q3 현금·매출 수치는 이번에 미확인.",
@@ -147,11 +157,11 @@
     "notes": "스폰서십 불가 명시 → 지원 우선순위 낮음. 오픈 여부 미확인."
    }
   ],
-  "last_updated": "2026-11-15",
+  "last_updated": "2026-11-29",
   "growth_assessment": {
    "signal": "stable",
    "rationale": "Boeing 투자·자산 인수(Wisk 포함 계약, closing 미확정)와 Anduril 방산 협업으로 후원자/수요 확대. 다만 매출 미미한 상장사로 현금 소모와 Joby와의 법적 분쟁 리스크 있음. 공고상 스폰서 불가 명시.",
-   "last_checked": "2026-11-08"
+   "last_checked": "2026-11-29"
   }
  },
  {
@@ -501,17 +511,25 @@
    }
   ],
   "visa_sponsorship": {
-   "known": false,
-   "evidence": "미조사",
+   "known": true,
+   "evidence": "jobright 집계 페이지의 H-1B 스폰서 태그(원문 미검증)",
    "source_url": "",
-   "last_checked": "2026-11-02"
+   "last_checked": "2026-11-29"
   },
-  "job_postings": [],
-  "last_updated": "2026-11-08",
+  "job_postings": [
+   {
+    "title": "Staff Systems Engineer – Product Safety",
+    "date_found": "2026-11-29",
+    "url": "https://jobright.ai/jobs/info/6972d3f498522904c697a5de",
+    "sponsorship_mentioned": true,
+    "notes": "집계 사이트(jobright) H-1B 태그만 확인; 원문/오픈 여부 미검증. Austin TX(서부 아님)."
+   }
+  ],
+  "last_updated": "2026-11-29",
   "growth_assessment": {
    "signal": "strong_growth",
-   "rationale": "Google·Mercedes-Benz 등 전략 투자자 포함 대형 라운드로 runway 우수 (~$1B 누적). Austin(TX) 소재라 서부 우선순위는 아님. 스폰서/안전직군 공고는 아직 미조사.",
-   "last_checked": "2026-11-08"
+   "rationale": "Google·Mercedes-Benz 등 전략 투자자 포함 대형 라운드로 runway 우수 (~$1B 누적). Austin(TX) 소재라 서부 우선순위는 아님. Product Safety 공고(H-1B 태그, 미검증) 확인.",
+   "last_checked": "2026-11-29"
   }
  },
  {
@@ -551,6 +569,11 @@
   "funding_stage": "2026-06-24 Churchill Capital Corp XI와 SPAC 합병 발표 ($2.5B 밸류, 총 $620M+ 중 신규 $200M); Series C $400M(2025)",
   "recent_news": [
    {
+    "date": "2026-11-29",
+    "summary": "Churchill Capital Corp XI(CCXI) SPAC 합병은 연말 종료 목표로 보도되나 11월 기준 종료 여부 미확인(주주 투표·SEC 심사 대기).",
+    "source_url": "https://www.geekwire.com/2026/digit-maker-agility-robotics-to-go-public-in-2-5b-deal-heres-what-the-filings-say-about-its-finances/"
+   },
+   {
     "date": "2026-06-24",
     "summary": "Agility, Churchill Capital XI SPAC 합병으로 Nasdaq 상장 추진, 밸류 $2.5B, Digit v5 양산 자금.",
     "source_url": "https://cryptobriefing.com/agility-robotics-spac-churchill-capital-xi/"
@@ -574,9 +597,9 @@
   "growth_assessment": {
    "signal": "strong_growth",
    "rationale": "GXO·Schaeffler·Toyota 등 고객, 상장 추진으로 자금 확보 중이나 SPAC 종료/주주 투표 리스크와 2024-04 레이오프 이력, 소스 간 총 조달액 불일치(미해결).",
-   "last_checked": "2026-11-03"
+   "last_checked": "2026-11-29"
   },
-  "last_updated": "2026-11-03"
+  "last_updated": "2026-11-29"
  },
  {
   "name": "Google DeepMind (Robotics)",
@@ -707,5 +730,41 @@
    "last_checked": "2026-11-15"
   },
   "last_updated": "2026-11-15"
+ },
+ {
+  "name": "FieldAI",
+  "location": "Irvine, CA",
+  "region_priority": "west_coast",
+  "industry": "robotics",
+  "headcount_estimate": "미확인",
+  "funding_stage": "$405M(2025-08, ~$2B 밸류); Hyundai 전략투자(2026-02); 2026-10 ~$700M @ ~$10B 텀시트 보도(체결 여부 소스 간 불일치)",
+  "recent_news": [
+   {
+    "date": "2026-10-02",
+    "summary": "Business Insider 인용: 약 $700M, ~$10B 밸류 라운드 term sheet 보도(SiliconANGLE). 투자자 NVentures/Khosla/Intel Capital은 집계사이트 기반으로 미검증.",
+    "source_url": "https://siliconangle.com/2026/10/02/robotics-ai-developer-fieldai-reportedly-raising-700m-in-funding/"
+   }
+  ],
+  "visa_sponsorship": {
+   "known": true,
+   "evidence": "Director of Safety Engineering 공고에 jobright H-1B 스폰서 태그(집계 사이트, 원문 미검증)",
+   "source_url": "https://jobright.ai/jobs/info/694a1a697d506e3808f55608",
+   "last_checked": "2026-11-29"
+  },
+  "job_postings": [
+   {
+    "title": "Director of Safety Engineering, Robotics & Autonomous Systems",
+    "date_found": "2026-11-29",
+    "url": "https://jobright.ai/jobs/info/694a1a697d506e3808f55608",
+    "sponsorship_mentioned": true,
+    "notes": "10+년 경력 요구(시니어); 회사 매핑·오픈 여부 집계 페이지 기준 미검증"
+   }
+  ],
+  "growth_assessment": {
+   "signal": "strong_growth",
+   "rationale": "1년 새 $2B→~$10B(보도) 밸류, Hyundai 등 전략/Tier-1 VC 참여로 자금력은 강함. 다만 최신 라운드 체결 미확정, 초고밸류 대비 매출(집계사이트 $100M 주장 미확인) 검증 필요.",
+   "last_checked": "2026-11-29"
+  },
+  "last_updated": "2026-11-29"
  }
 ]
