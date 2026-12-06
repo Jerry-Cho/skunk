@@ -8,6 +8,11 @@
   "funding_stage": "Series B $100M(2024-01, $820M); $1B 라운드 협의 보도(미확정)",
   "recent_news": [
    {
+    "date": "2026-12-06",
+    "summary": "Senior Staff Functional Systems Safety Engineer(San Carlos, 10+년) 공고가 이번 주 검색에도 노출; 스폰서 문구 여전히 미확인. 1x.recruitee.com 접근이 세션 네트워크에서 차단되어 원문 확인 불가.",
+    "source_url": "https://1x.recruitee.com/o/senior-staff-functional-systems-safety-engineer-robot-safety/c/new"
+   },
+   {
     "date": "2026-11-15",
     "summary": "Senior Staff Functional Systems Safety Engineer (San Carlos, $170-259K) 공고가 이번 주에도 검색에 노출됨(오픈 여부 원문 미검증). 스폰서 문구는 여전히 미확인.",
     "source_url": "https://1x.recruitee.com/o/senior-staff-functional-systems-safety-engineer-robot-safety"
@@ -38,7 +43,7 @@
     "notes": "On-site San Carlos, $170k-259k + equity, 10+ yrs FuSa 및 MS/PhD 요구(집계 사이트 기준). 일부 집계 페이지는 마감 표시 → 현재 오픈 여부 미확인. HARA/FMEA/FTA 수행."
    }
   ],
-  "last_updated": "2026-11-15",
+  "last_updated": "2026-12-06",
   "growth_assessment": {
    "signal": "strong_growth",
    "rationale": "OpenAI·EQT 등 투자, $10B+ 밸류 목표 $1B 조달 논의 보도(미확정), NEO 사전주문 1만 건 주장. 다만 검증된 최신 라운드는 미확인이고 공고에 스폰서 언급 없음.",
@@ -203,6 +208,11 @@
   "funding_stage": "Late-stage private",
   "recent_news": [
    {
+    "date": "2026-12-06",
+    "summary": "$5B Series H(5월, 밸류 $61B) 재확인. 신규 12월 이벤트는 미확인.",
+    "source_url": "https://techora.ru/news/finansirovanie-robototekhniki-i-ii-v-2026-2026-11-27"
+   },
+   {
     "date": "2026-11-22",
     "summary": "ITAR 관련: H-1B/OPT 인력은 export-control 요건상 방위 프로그램 투입이 제한될 수 있다는 업계 블로그 시각(상업 블로그, 미검증); Joby가 비시민권자에게 더 접근 용이하다고 언급.",
     "source_url": "https://www.f1jobs.io/resources/blog/software-engineer-defense-tech-primeair-anduril-visa"
@@ -228,11 +238,11 @@
     "notes": "다수 공고 존재(Costa Mesa, Atlanta 등). Staff $126-167K. 스폰서십 문구 미확인; 방산이라 U.S. person 요건 가능성 높음."
    }
   ],
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-06",
   "growth_assessment": {
    "signal": "strong_growth",
-   "rationale": "$61B 밸류(5월), ~$100B 라운드 협상 보도(미확정), Archer 협업 등 성장 속도 매우 빠름. 단, 방산 특성상 U.S. person/ITAR 제약과 낮은 H-1B 이력 때문에 외국인 지원자에게는 접근성이 낮음.",
-   "last_checked": "2026-11-08"
+   "rationale": "$5B Series H·$61B 밸류로 자금력 최상급이나 방산 특성상 U.S. person/ITAR 제약으로 외국인 접근성 낮음.",
+   "last_checked": "2026-12-06"
   }
  },
  {
@@ -373,6 +383,11 @@
   "funding_stage": "Alphabet 자회사; 2026-02 $16B 조달, 밸류 $126B",
   "recent_news": [
    {
+    "date": "2026-12-06",
+    "summary": "11/29자 로보틱스 펀딩 정리에서 Waymo가 2026 physical-AI 조달 1위($16B, 밸류 $126B)로 재확인. 12월 신규 레이오프/자금 이슈는 검색에서 미확인.",
+    "source_url": "https://techora.ru/news/finansirovanie-robototekhniki-i-ii-v-2026-2026-11-27"
+   },
+   {
     "date": "2026-11-22",
     "summary": "Denver/San Diego/Tampa 확장 보도(총 14개 도시 계획, 날짜 미확정), 올해 여러 차례 리콜(약 4,000대 공사구간 리스크 건 포함) — 성장 중이나 안전 이슈가 FuSa/System Safety 수요를 뒷받침.",
     "source_url": "https://www.fox9.com/news/driverless-robotaxis-expand-more-us-cities.amp"
@@ -410,11 +425,11 @@
     "notes": "Head of Functional Safety 계열 시니어 포지션 가능, $268-340K 표기. 오픈 여부 미검증."
    }
   ],
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-12-06",
   "growth_assessment": {
    "signal": "strong_growth",
-   "rationale": "$16B 조달(2026-02, $126B)과 지속적 도시 확장으로 자본·채용 여력 최상급. 리콜 다수는 규제 리스크이나 safety 직군 수요를 키우는 방향. 레이오프 신호 미확인.",
-   "last_checked": "2026-11-22"
+   "rationale": "$16B Series D(밸류 $126B)로 2026 로보틱스 조달 1위, 도시 확장 지속. 12월 기준 신규 레이오프 신호 미확인(검색 한계).",
+   "last_checked": "2026-12-06"
   }
  },
  {
@@ -500,6 +515,11 @@
   "funding_stage": "Series A 누적 $935M+ (2026-02 보도, extension $520M)",
   "recent_news": [
    {
+    "date": "2026-12-06",
+    "summary": "검색 결과에 Apptronik Staff Systems Safety Engineer 공고가 Sunnyvale 소재로 노출(기존 기록은 Austin) — 위치/오픈 여부 원문 미검증.",
+    "source_url": "https://www.dice.com/job-detail/bb2483ee-7208-48ea-9ff4-1684c04d7bd9"
+   },
+   {
     "date": "2026-02-11",
     "summary": "Series A 누적 $935M+ (신규 $520M extension) 보도.",
     "source_url": "https://www.pulse.bot/venture-capital/news/apptronik-closes-over-935m-series-a-with-new-520m-extension-round-c3063e7d-f3b9-44e6-ba04-b7bc3f7dec0f"
@@ -525,11 +545,11 @@
     "notes": "집계 사이트(jobright) H-1B 태그만 확인; 원문/오픈 여부 미검증. Austin TX(서부 아님)."
    }
   ],
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-06",
   "growth_assessment": {
    "signal": "strong_growth",
    "rationale": "Google·Mercedes-Benz 등 전략 투자자 포함 대형 라운드로 runway 우수 (~$1B 누적). Austin(TX) 소재라 서부 우선순위는 아님. Product Safety 공고(H-1B 태그, 미검증) 확인.",
-   "last_checked": "2026-11-29"
+   "last_checked": "2026-12-06"
   }
  },
  {
@@ -610,6 +630,11 @@
   "funding_stage": "Alphabet 자회사",
   "recent_news": [
    {
+    "date": "2026-12-06",
+    "summary": "Staff Functional Safety Engineer (Robotics) 공고에 \"historically provides H-1B sponsorship\" 표기(집계 사이트, 미검증).",
+    "source_url": "https://simplify.jobs/p/680a688b-1888-4287-a11c-3d21ede290b8/Staff-Functional-Safety-Engineer"
+   },
+   {
     "date": "2026-11-22",
     "summary": "Staff Functional Safety Engineer 공고가 집계 사이트에서 'historically provides H1B sponsorship' 문구와 함께 노출; 석사/박사 및 FuSa 자격 요구.",
     "source_url": "https://jobright.ai/jobs/info/69828e66348f733a5c35766e"
@@ -627,6 +652,13 @@
    "last_checked": "2026-11-22"
   },
   "job_postings": [
+   {
+    "title": "Staff Functional Safety Engineer (Robotics)",
+    "date_found": "2026-12-06",
+    "url": "https://simplify.jobs/p/680a688b-1888-4287-a11c-3d21ede290b8/Staff-Functional-Safety-Engineer",
+    "sponsorship_mentioned": true,
+    "notes": "집계 사이트(simplify)에서 H-1B 스폰서 이력 표기. 근무지(Mountain View 추정)·오픈 여부 원문 미검증."
+   },
    {
     "title": "Staff Functional Safety Engineer (Robotics & AI)",
     "date_found": "2026-11-22",
@@ -647,7 +679,7 @@
    "rationale": "Alphabet 자금력으로 재무 리스크 매우 낮고 로보틱스 안전 Staff급 채용은 로봇 사업 확대 신호. 단 대기업이라 채용 경쟁이 치열하고 CFSE 자격이 요구됨.",
    "last_checked": "2026-11-08"
   },
-  "last_updated": "2026-11-22"
+  "last_updated": "2026-12-06"
  },
  {
   "name": "Reliable Robotics",
@@ -699,6 +731,11 @@
   "funding_stage": "2025-03 $95M(Lightspeed·Sumitomo 주도), 밸류 $1.65B, 누적 ~$291M; 2026 라운드는 집계 사이트 간 불일치로 미확인",
   "recent_news": [
    {
+    "date": "2026-12-06",
+    "summary": "Lead Functional Safety Engineer 신규 공고(jobs.lever.co) 검색 노출 — 원문은 네트워크 차단으로 확인 못함, 스폰서 문구 미확인.",
+    "source_url": "https://jobs.lever.co/dexterity/ab404c3f-a336-4a6c-b31b-07d048feb3dc"
+   },
+   {
     "date": "2026-03",
     "summary": "Foresight(world model + 4D box-packing agent) 발표(집계 출처, 1차 미확인).",
     "source_url": "https://www.caplight.com/company/dexterity"
@@ -717,6 +754,13 @@
   },
   "job_postings": [
    {
+    "title": "Lead Functional Safety Engineer",
+    "date_found": "2026-12-06",
+    "url": "https://jobs.lever.co/dexterity/ab404c3f-a336-4a6c-b31b-07d048feb3dc",
+    "sponsorship_mentioned": false,
+    "notes": "신규 발견(검색 스니펫만; 위치·스폰서·오픈 여부 미검증). 기존 Functional Safety Engineer 공고와 별개."
+   },
+   {
     "title": "Functional Safety Engineer",
     "date_found": "2026-11-15",
     "url": "https://jobs.lever.co/dexterity/af32347b-bb18-4205-aadf-463283ed2285",
@@ -726,10 +770,10 @@
   ],
   "growth_assessment": {
    "signal": "stable",
-   "rationale": "Lightspeed·Sumitomo 투자와 FedEx/UPS 등 물류 고객 기반, 밸류 $1.65B. 확인된 최신 라운드가 2025-03이라 현재 런웨이는 불명확.",
-   "last_checked": "2026-11-15"
+   "rationale": "Lightspeed·Sumitomo 투자, 물류 대형 고객, Lead급 안전 인력 추가 채용은 긍정 신호. 최신 라운드가 2025-03이라 런웨이는 여전히 불명확.",
+   "last_checked": "2026-12-06"
   },
-  "last_updated": "2026-11-15"
+  "last_updated": "2026-12-06"
  },
  {
   "name": "FieldAI",
